@@ -2,11 +2,11 @@
 
 This page lists infrastructure and developer tools that fit Unimatrix users: people connecting MCP clients, building agents, or self-hosting with Docker and PostgreSQL (pgvector).
 
-It is public documentation, not a paid placement until a tracking URL is filled in. The live product docs at [deployunimatrix.com/docs](https://www.deployunimatrix.com/docs) are served from the closed-source product app; this repository does not automatically update that site.
+It is public documentation. Railway and DigitalOcean currently have approved tracking URLs; other product links stay unpaid official URLs until a tracking URL is added. The live product docs at [deployunimatrix.com/docs](https://www.deployunimatrix.com/docs) are served from the closed-source product app; this repository does not automatically update that site.
 
 ## Affiliate disclosure
 
-Some links on this page may be affiliate links. If a referral URL is configured in [`affiliates.json`](affiliates.json) and you buy through it, Unimatrix may earn a commission, at no extra cost to you. That compensation could affect how you weigh a recommendation. Until a tracking URL is added, the links below go to the official product sites and are not paid links.
+Some links on this page may be affiliate links. If a referral URL is configured in [`affiliates.json`](affiliates.json) and you buy through it, Unimatrix may earn a commission, at no extra cost to you. That compensation could affect how you weigh a recommendation. Railway and DigitalOcean currently have tracking URLs configured. Namecheap and Pinecone still use official product links and are not paid links until a tracking URL is added.
 
 See [16 CFR 255.5](https://www.ecfr.gov/current/title-16/chapter-I/subchapter-B/part-255) (material connections must be clearly and conspicuously disclosed).
 
@@ -22,7 +22,7 @@ See [16 CFR 255.5](https://www.ecfr.gov/current/title-16/chapter-I/subchapter-B/
 ### Hosting and deploy
 
 - **Railway** — Straightforward deploys for side projects and small services. The official affiliate program pays 15% of a referred customer's invoices for the first 12 months and requires only a Railway account ([program docs](https://docs.railway.com/community/affiliate-program)). Self-hosting Unimatrix itself is an Enterprise option discussed under agreement; Railway is a fit for related apps and supporting services.
-- **DigitalOcean** — Droplets, managed databases, and app hosting if you want a conventional VPS or a Postgres host. Official program: 10% of monthly spend for 12 months ([affiliates](https://www.digitalocean.com/affiliates)).
+- **DigitalOcean** — Droplets, managed databases, and app hosting if you want a conventional VPS or a Postgres host. This is an affiliate link: 10% of monthly spend for 12 months ([DigitalOcean](https://www.awin1.com/cread.php?awinmid=123996&awinaffid=3166139)).
 - **Namecheap** — Domains, hosting, and TLS certificates. Commissions apply to a new customer's first eligible order ([rates](https://www.namecheap.com/support/knowledgebase/article.aspx/9933/55/what-are-the-namecheap-commission-rates/), [signup](https://www.namecheap.com/affiliates/)).
 
 ### Data and AI applications
@@ -38,4 +38,4 @@ See [16 CFR 255.5](https://www.ecfr.gov/current/title-16/chapter-I/subchapter-B/
 
 ## Official signup URLs
 
-Use the URLs in [`affiliates.json`](affiliates.json). Fill `affiliateUrl` only after approval.
+Use the URLs in [`affiliates.json`](affiliates.json). Railway and DigitalOcean already have approved tracking URLs. Fill `affiliateUrl` for other programs only after approval.
